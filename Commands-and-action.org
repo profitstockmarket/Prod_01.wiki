@@ -14,7 +14,7 @@ https://account.mongodb.com/account/login?n=%2Fv2%2F5fb27572ca16c14d77c3b269&nex
 *** Social
 *** Stock Analysis 
  
-## Common Component :
-###Service 
+** Common Component :
+*** Service 
 
 
