@@ -10,7 +10,7 @@ Store information of Stocks/Shares which will be dynamically stored and loaded f
 ADD/REMOVE/EDIT operations on the Stock list by Admin only 
 
 The Technology Stack for the Project is designed on MEAN stack on Cloud 
-M - MongoDB Database over Mongoose , hosted on AWS free server    
+M - MongoDB Database over Mongoose , hosted on AWS free server                                 
 E - Express Server   
 A - Angular 10 on Frontend 
 N - Node JS 
