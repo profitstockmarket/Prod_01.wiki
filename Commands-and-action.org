@@ -9,10 +9,10 @@ To Run Now: ng serve --port 4250 (You an change 4500 to any number you want to u
 https://account.mongodb.com/account/login?n=%2Fv2%2F5fb27572ca16c14d77c3b269&nextHash=%23clusters
 
 ** Component :
-###Homepage 
-###Portfolio
-###Social
-###Stock Analysis 
+*** Homepage 
+*** Portfolio
+*** Social
+*** Stock Analysis 
  
 ## Common Component :
 ###Service 
