@@ -26,4 +26,5 @@ Consistency
 This principle requires you to divide your design into thirds (three rows and three column layout) to see where the lines intersect and figure out where the design’s focal points are. It’s an effective technique to kick off your website’s composition and choose the positioning and framing of elements. Using a grid is the easiest way to apply this technique to any design.
 
 ## References 
+* https://www.codecademy.com/learn/paths/learn-how-to-build-websites
 
