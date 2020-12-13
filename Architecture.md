@@ -1,3 +1,9 @@
+# Business Architecture (AA)
+
+# Application Architecture (AA)
+
+# Information Architecture (IA)
+
 Organizing information on the website in a way that’s clear, intuitive, and sensible. Think about your own experience browsing the web: landing on a web page that is poorly planned and doesn’t prove its relevance in a matter of seconds is frustrating and likely makes you hit the close or back button immediately. 
 
 Good navigation has three main characteristics: 
