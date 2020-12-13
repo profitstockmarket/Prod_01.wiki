@@ -1,3 +1,5 @@
+# Mission Vision Values :
+
 ProfitStockMarket.com is an project to launch a website to help retail investors with ideas, recommendation and Q&A regarding stocks and Stock Market fundamentals.
 
 Objective of the project is to Design, Develop and Host a B2C Website over server-less cloud(AWS) architecture that can cater to following Business needs .
@@ -17,6 +19,11 @@ N - Node JS
 
 Application has been developed on Visual Code Studio and GITHUB is the repo 
 
+# Team 
+shashi shekhar : Director 
+Suprit K Bal : Tech Director and lead angular consultant  
+
+Consultants :
 
 
 
