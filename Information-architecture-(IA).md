@@ -6,7 +6,7 @@ Simplicity
 Clarity
 Consistency
 
-## Visually prioritize key elements 
+## Visually prioritize key elements - Human Visual Design 
 
 ### 1. Size 
 ### 2. Color
