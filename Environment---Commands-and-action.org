@@ -5,6 +5,11 @@ this will host the server on localport 3000
 For Permanent: Goto nodel_modules/angular-cli/commands/server. js Search for var defaultPort = process. env. PORT || 4200; and change 4200 to anything else you want.
 To Run Now: ng serve --port 4250 (You an change 4500 to any number you want to use as your port)
 
+** Naming Convention 
+Class Names
+When we add names to our classes, we should use upper camel case style with the added suffix that represents the type of our file:
+ 
+
 ** DataBase 
 https://account.mongodb.com/account/login?n=%2Fv2%2F5fb27572ca16c14d77c3b269&nextHash=%23clusters
 
@@ -16,5 +21,10 @@ https://account.mongodb.com/account/login?n=%2Fv2%2F5fb27572ca16c14d77c3b269&nex
  
 ** Common Component :
 *** Service 
+***Header 
+NewloginRequest - On Click of Login Button on Navbar, New Login request will be evoked through angular event binding 
+*** 1. initial value : false (by defaul new login will not be triggered)
+
+***Footer 
 
 
